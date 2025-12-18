@@ -1,0 +1,7 @@
+{
+  "name": "BUMDes Cibuntu Digital Management",
+  "description": "Sistem manajemen terintegrasi untuk BUMDes Desa Cibuntu, mencakup unit usaha Peternakan Ayam Pedaging dan Pengelolaan Sampah Terpadu (TPST).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
